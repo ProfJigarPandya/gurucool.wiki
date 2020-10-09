@@ -19,6 +19,8 @@ Explicit Model
 Assess whether an image contains objectionable or adult content that may be unsuitable for general audiences.
 
 
+
+
 Service Created using Catlog-> IBM Services -> AI/Machine Learning->Visual Recognition
 
 Prior creating service learn about Resource Group, Cloud Foundry Orgs and Spaces. using top menu : Manage->Account
@@ -26,3 +28,7 @@ Prior creating service learn about Resource Group, Cloud Foundry Orgs and Spaces
 Demo Programs:
 https://github.com/ProfJigarPandya/gurucool/tree/main/VisualRecognitionServiceSample
 https://github.com/ProfJigarPandya/gurucool/tree/main/VisualRecognitionCustomModel
+
+
+Service Details Page:
+Find meaning in visual content! Analyze images for scenes, objects, and other content. Choose a default model off the shelf, or create your own custom classifier. Develop smart applications that analyze the visual content of images or video frames to understand what is happening in a scene.
