@@ -42,5 +42,6 @@ Service Created using Catlog-> Software-> Developer Tools ->
 Starter Kits -> IBM Kubernetes Service -> Red Hat OpenShift
 
 
-
+This actually creates an app.
+Connect existing services i.e. VisualRecognition. cloudStorage.
 
