@@ -17,3 +17,8 @@ Create custom, unique visual classifiers. Use the service to recognize custom vi
 
 Explicit Model
 Assess whether an image contains objectionable or adult content that may be unsuitable for general audiences.
+
+
+Service Created using Catlog-> IBM Services -> AI/Machine Learning->Visual Recognition
+
+Prior creating service learn about Resource Group, Cloud Foundry Orgs and Spaces. using top menu : Manage->Account
