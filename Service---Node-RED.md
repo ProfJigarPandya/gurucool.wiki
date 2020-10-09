@@ -43,7 +43,7 @@ Starter Kits -> IBM Kubernetes Service -> Red Hat OpenShift
 
 
 This actually creates an app.
-Connect existing services i.e. VisualRecognition. CloudObjectStorage.
+Connect existing services i.e. VisualRecognition. CloudObjectStorage, TextToSpeech.
 
 May rename the app appropriately .i.e. CaptionIt.
 
