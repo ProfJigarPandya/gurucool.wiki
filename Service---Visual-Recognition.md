@@ -22,3 +22,7 @@ Assess whether an image contains objectionable or adult content that may be unsu
 Service Created using Catlog-> IBM Services -> AI/Machine Learning->Visual Recognition
 
 Prior creating service learn about Resource Group, Cloud Foundry Orgs and Spaces. using top menu : Manage->Account
+
+Demo Programs:
+https://github.com/ProfJigarPandya/gurucool/tree/main/VisualRecognitionServiceSample
+https://github.com/ProfJigarPandya/gurucool/tree/main/VisualRecognitionCustomModel
