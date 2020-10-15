@@ -14,6 +14,8 @@ ic login
 
 With username/emailid and password of ibm cloud.
 
+Learn about your current env
+ic target
 
 List out all regions code:
 ic regions
@@ -21,10 +23,8 @@ ic regions
 Select the region of your choice if the default selected is not appropriate:
 ic target -r us-south
 
-Learn about your current env
-ic target
 
-List out all resource groups availalbe:
+List out all resource groups available:
 ic resource groups
 
 If the resource group is not set 
@@ -39,12 +39,8 @@ Set the Space:
 ic target -s dev-ussouth
 
 
-
 ibmcloud dev build
 
 ibmcloud dev run
 
 ibmcloud dev deploy
-
-
-dev-ussouth
