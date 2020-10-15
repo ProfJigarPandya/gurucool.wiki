@@ -14,4 +14,6 @@ Many of these nodes can be installed directly from the editor's palette manager 
 
 The recommended approach is to edit your application's package.json file to include the additional node modules and then redeploy the application. This can be done using the Continuous Delivery feature on the application's IBM Cloud dashboard.
 
+https://developer.ibm.com/tutorials/how-to-create-a-node-red-starter-application/
+
 For more information, follow this tutorial on IBM Developer.
