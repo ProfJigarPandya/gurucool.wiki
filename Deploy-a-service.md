@@ -40,9 +40,11 @@ ic target -s dev-ussouth
 
 
 
+ibmcloud dev build
 
+ibmcloud dev run
 
-
+ibmcloud dev deploy
 
 
 dev-ussouth
