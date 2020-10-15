@@ -17,3 +17,14 @@ The recommended approach is to edit your application's package.json file to incl
 https://developer.ibm.com/tutorials/how-to-create-a-node-red-starter-application/
 
 For more information, follow this tutorial on IBM Developer.
+
+
+Finish the install
+You have made the following selections:
+
+Secure your editor so only authorised users can access it
+You can change these settings at any time by setting the following environment variables via the IBM Cloud console:
+
+NODE_RED_USERNAME - the username
+NODE_RED_PASSWORD - the password
+NODE_RED_GUEST_ACCESS - if set to `true`, allows anyone read-only access to the editor
